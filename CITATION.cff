@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "archimedean-kirigami: 3-cycle enumeration and deployment paths for kirigami derived from Archimedean tilings"
+authors:
+  - family-names: Suzuki
+    given-names: Yuya
+    affiliation: "Graduate School of Science and Engineering, Toyo University"
+    orcid: "https://orcid.org/0009-0000-7724-6402"
+  - family-names: Yoshino
+    given-names: Takashi
+    affiliation: "Department of Mechanical Engineering, Toyo University"
+    orcid: "https://orcid.org/0000-0003-1756-0162"
+license: MIT
+repository-code: "https://github.com/takashi-randomwalker/archimedean-kirigami"
+preferred-citation:
+  type: article
+  title: "Deployability and Classification of Kirigami Structures Derived from Archimedean Tilings"
+  authors:
+    - family-names: Suzuki
+      given-names: Yuya
+    - family-names: Yoshino
+      given-names: Takashi
+  journal: "Proceedings of the Royal Society A"
+  status: submitted
