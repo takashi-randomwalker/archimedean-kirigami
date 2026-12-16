@@ -40,7 +40,13 @@ Run the scripts from inside `deploy_path/`.
 | `fig31212b.py` | Snapshots and M(θ) for (3,12,12), compared with M = cos²(15°−θ)/cos²15°. |
 | `snub_enum.py`, `snub_path.py` | (3,3,3,3,6) with the hexagons removed (Table 3, row 12): hinge assignments and their deployment. |
 | `snub_p3.py` | Row 12 path preserving the threefold symmetry; writes `snub_p3_traj.npy`. |
-| `fig_paths.py` | Figure 5 of the article (needs `snub_p3_traj.npy`): `python3 snub_p3.py && python3 fig_paths.py Fig05_paths.pdf`. |
+| `fig_paths.py` | Figure 6 of the article (needs `snub_p3_traj.npy`): `python3 snub_p3.py && python3 fig_paths.py Fig06_paths.pdf`. |
+| `esm_movies.py` | Electronic supplementary material, movies 1 and 2 (the paths of Figure 6; needs `ffmpeg`): `python3 esm_movies.py OUTDIR`. |
+| `row16_sig.py`, `row16_sig_lib.py`, `row16_fig.py` | Table 3, No. 16 and No. 11: hinge layouts in larger supercells, classified by the hinge positions on each tile (`SQGAP=0` for No. 11); `row16_fig.py` draws the layout with M = 3.478. |
+| `row11_fig.py` | Table 3, No. 11: draws every deploying layout in a doubled cell, e.g. `python3 row11_fig.py '[[1,1],[1,-1]]' d`. |
+| `mixed.py` | Section 4.5: combination of cells with and without removal, e.g. one square removed in every 2×2 block of (4,4,4,4). |
+| `fig_tilings.py` | Figure 2 of the article: the eleven tilings with the status of the design types. |
+| `fig3_rearrange.py` | Utility used to arrange the photographs of Figure 4 (python-pptx); not needed to reproduce results. |
 
 Conventions: unit edge length; the compact state is the parent tiling and
 S_compact is the area of its unit cell including removed polygons; the
