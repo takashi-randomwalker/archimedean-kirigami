@@ -19,15 +19,14 @@ plt.rcParams.update({"font.family": "serif", "mathtext.fontset": "cm",
 # tiles coloured by number of sides
 FILL = {3: "#f6c98b", 4: "#a8d8a0", 6: "#9ec9e8", 8: "#c9b6e4", 12: "#f2a7b8"}
 
-# status from Table 2: "y" realised, "n" ruled out, "?" open;
-# for k = 5 the A/B entry is a single open entry
+# status from Table 2: "y" realised, "n" ruled out, "?" open
 ROWS = [
-    (3, [((6, 6, 6), "?yyn"), ((3, 12, 12), "??yn"),
-         ((4, 6, 12), "??yn"), ((4, 8, 8), "?yyn")]),
-    (4, [((4, 4, 4, 4), "yyyy"), ((3, 6, 3, 6), "y??y"),
+    (3, [((6, 6, 6), "nyyn"), ((3, 12, 12), "n?yn"),
+         ((4, 6, 12), "n?yn"), ((4, 8, 8), "nyyn")]),
+    (4, [((4, 4, 4, 4), "yyyy"), ((3, 6, 3, 6), "y?yy"),
          ((3, 4, 6, 4), "??yy")]),
-    (5, [((3, 3, 3, 3, 6), "??yy"), ((3, 3, 3, 4, 4), "??y?"),
-         ((3, 3, 4, 3, 4), "??yy")]),
+    (5, [((3, 3, 3, 3, 6), "n?yy"), ((3, 3, 3, 4, 4), "n?y?"),
+         ((3, 3, 4, 3, 4), "n?yy")]),
     (6, [((3, 3, 3, 3, 3, 3), "y??y")]),
 ]
 HALF = 2.6          # half-width of the window, in edge lengths
@@ -53,15 +52,13 @@ def draw_tiling(ax, cfg):
 
 
 def badges(fig, ax, status, k):
-    """Four boxes A-D under the panel; for k = 5, A and B share one box."""
+    """Four boxes A-D under the panel."""
     b = ax.get_position()
     w = b.width / 4.6
     h = w * fig.get_figwidth() / fig.get_figheight() * 0.62
     y = b.y0 - h - 0.006
     x0 = b.x0 + (b.width - 4 * w) / 2
     boxes = [("A", 0, 1), ("B", 1, 1), ("C", 2, 1), ("D", 3, 1)]
-    if k == 5:
-        boxes = [("A/B", 0, 2), ("C", 2, 1), ("D", 3, 1)]
     for lab, i, span in boxes:
         s = status[i]
         x = x0 + i * w + 0.004

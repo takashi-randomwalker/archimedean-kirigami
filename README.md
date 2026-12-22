@@ -4,7 +4,7 @@ Code accompanying
 
 > Y. Suzuki and T. Yoshino, *Deployability and Classification of Kirigami
 > Structures Derived from Archimedean Tilings*, submitted to Proceedings of
-> the Royal Society A.
+> the Royal Society A (preprint: arXiv:2612.23049).
 
 Python 3 (tested with 3.15, NumPy 2.5, SciPy 1.18, Matplotlib 3.11).
 `verify_3cycle/` uses the standard library only.
@@ -43,6 +43,7 @@ Run the scripts from inside `deploy_path/`.
 | `fig_paths.py` | Figure 6 of the article (needs `snub_p3_traj.npy`): `python3 snub_p3.py && python3 fig_paths.py Fig06_paths.pdf`. |
 | `esm_movies.py` | Electronic supplementary material, movies 1 and 2 (the paths of Figure 6; needs `ffmpeg`): `python3 esm_movies.py OUTDIR`. |
 | `row16_sig.py`, `row16_sig_lib.py`, `row16_fig.py` | Table 3, No. 16 and No. 11: hinge layouts in larger supercells, classified by the hinge positions on each tile (`SQGAP=0` for No. 11); `row16_fig.py` draws the layout with M = 3.478. |
+| `typeB_suzuki.py` | Table 3, No. 4–6 (Type B): enumerates the hinge placements at the hinged vertices of the physical models and deploys each connected layout to maximal area: `python3 typeB_suzuki.py 4 5 6`. |
 | `row11_fig.py` | Table 3, No. 11: draws every deploying layout in a doubled cell, e.g. `python3 row11_fig.py '[[1,1],[1,-1]]' d`. |
 | `mixed.py` | Section 4.5: combination of cells with and without removal, e.g. one square removed in every 2×2 block of (4,4,4,4). |
 | `fig_tilings.py` | Figure 2 of the article: the eleven tilings with the status of the design types. |
