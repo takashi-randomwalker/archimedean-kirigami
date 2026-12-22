@@ -11,6 +11,7 @@ authors:
     affiliation: "Department of Mechanical Engineering, Toyo University"
     orcid: "https://orcid.org/0000-0003-1756-0162"
 license: MIT
+doi: "10.5281/zenodo.25517895"
 repository-code: "https://github.com/takashi-randomwalker/archimedean-kirigami"
 preferred-citation:
   type: article

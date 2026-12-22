@@ -1,5 +1,7 @@
 # archimedean-kirigami
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25517895.svg)](https://doi.org/10.5281/zenodo.25517895)
+
 Code accompanying
 
 > Y. Suzuki and T. Yoshino, *Deployability and Classification of Kirigami
@@ -56,4 +58,5 @@ deployed state is the configuration of maximal unit-cell area.
 ## License
 
 MIT (see `LICENSE`).  If you use this code, please cite the article
-(`CITATION.cff`).
+(`CITATION.cff`).  Archived versions: Zenodo, doi:10.5281/zenodo.25517895
+(all versions); v1.0, doi:10.5281/zenodo.25517896.
